@@ -1457,7 +1457,6 @@ private:
 	mstudioeyeball_t(const mstudioeyeball_t& vOther);
 };
 
-
 // ikinfo
 struct mstudioiklink_t
 {

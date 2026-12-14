@@ -205,12 +205,12 @@ $Project "datacache"
 
 $Project "datamodel"
 {
-	"datamodel/datamodel.vpc" [$WIN32||$POSIX]
+	"datamodel/datamodel.vpc" [$WIN32||$POSIX||$WIN64]
 }
 
 $Project "datamodel_pyd_python2.5"
 {
-	"sdktools/python/datamodel_pyd/datamodel_pyd_python2.5.vpc" [$WIN32]
+	"sdktools/python/datamodel_pyd/datamodel_pyd_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "datamodel_pyd_python2.6"
@@ -260,17 +260,17 @@ $Project "dist2alpha"
 
 $Project "dme_controls"
 {
-	"vgui2/dme_controls/dme_controls.vpc" [$WIN32]
+	"vgui2/dme_controls/dme_controls.vpc" [$WIN32||$WIN64]
 }
 
 $Project "dmeutils"
 {
-	"dmeutils/dmeutils.vpc" [$WIN32]
+	"dmeutils/dmeutils.vpc" [$WIN32||$WIN64]
 }
 
 $Project "dmserializers"
 {
-	"dmserializers/dmserializers.vpc" [$WIN32||$POSIX]
+	"dmserializers/dmserializers.vpc" [$WIN32||$POSIX||$WIN64]
 }
 
 $Project "dmxconvert"
@@ -280,12 +280,12 @@ $Project "dmxconvert"
 
 $Project "dmxedit"
 {
-	"utils/dmxedit/dmxedit.vpc" [$WIN32]
+	"utils/dmxedit/dmxedit.vpc" [$WIN32||$WIN64]
 }
 
 $Project "dmxeditlib"
 {
-	"dmxeditlib\dmxeditlib.vpc" [$WIN32]
+	"dmxeditlib\dmxeditlib.vpc" [$WIN32||$WIN64]
 }
 
 $Project "dmxloader"
@@ -295,7 +295,7 @@ $Project "dmxloader"
 
 $Project "dmxtest"
 {
-	"unittests/dmxtest/dmxtest.vpc" [$WIN32]
+	"unittests/dmxtest/dmxtest.vpc" [$WIN32||$WIN64]
 }
 
 $Project "dumpmatsyshelp"
@@ -322,7 +322,7 @@ $Project "dxsupportclean"
 
 $Project "elementviewer"
 {
-	"utils/elementviewer/elementviewer.vpc" [$WIN32]
+	"utils/elementviewer/elementviewer.vpc" [$WIN32||$WIN64]
 }
 
 $Project "engine"
@@ -357,7 +357,7 @@ $Project "fgdlib"
 
 $Project "FileSystemOpenDialog"
 {
-	"utils/FileSystemOpenDialog/FileSystemOpenDialog.vpc" [$WIN32]
+	"utils/FileSystemOpenDialog/FileSystemOpenDialog.vpc" [$WIN32||$WIN64]
 }
 
 $Project "filesystem_stdio"
@@ -532,7 +532,7 @@ $Project "hlsl_to_glsl"
 
 $Project "ifm"
 {
-	"tools/ifm/ifm.vpc" [$WIN32]
+	"tools/ifm/ifm.vpc" [$WIN32 || $WIN64]
 }
 
 $Project "ihvtest1"
@@ -767,7 +767,7 @@ $Project "map_crack"
 
 $Project "materialobjects"
 {
-	"materialobjects/materialobjects.vpc" [$WIN32]
+	"materialobjects/materialobjects.vpc" [$WIN32||$WIN64]
 }
 
 $Project "materialsystem"
@@ -827,7 +827,7 @@ $Project "mdlcompile"
 
 $Project "mdlobjects"
 {
-	"mdlobjects/mdlobjects.vpc" [$WIN32]
+	"mdlobjects/mdlobjects.vpc" [$WIN32||$WIN64]
 }
 
 //$Project "mdmpRipper"
@@ -883,7 +883,7 @@ $Project "mdllib"
 
 $Project "movieobjects"
 {
-	"movieobjects/movieobjects.vpc" [$WIN32||$POSIX]
+	"movieobjects/movieobjects.vpc" [$WIN32||$POSIX||$WIN64]
 }
 
 $Project "mxtoolkitwin32"
@@ -1179,7 +1179,7 @@ $Project "server"
 
 $Project "serverbrowser"
 {
-	"serverbrowser/serverbrowser.vpc" [$WIN32||$POSIX]
+	"serverbrowser/serverbrowser.vpc" [$WIN32||$POSIX||$WIN64]
 }
 
 $Project "ServerMonitor"
@@ -1199,7 +1199,7 @@ $Project "sfmgen"
 
 $Project "sfmobjects"
 {
-	"sfmobjects/sfmobjects.vpc" [$WIN32]
+	"sfmobjects/sfmobjects.vpc" [$WIN32||$WIN64]
 }
 
 $Project "shadercompile_dll"
@@ -1379,7 +1379,7 @@ $Project "studiorender"
 
 $Project "swig_datamodel_lib_python2.5"
 {
-	"sdktools/python/swig_datamodel_lib/swig_datamodel_lib_python2.5.vpc" [$WIN32]
+	"sdktools/python/swig_datamodel_lib/swig_datamodel_lib_python2.5.vpc" [$WIN32 || $WIN64]
 }
 
 $Project "swig_datamodel_lib_python2.6"
@@ -1389,7 +1389,7 @@ $Project "swig_datamodel_lib_python2.6"
 
 $Project "swig_dmeutils_lib_python2.5"
 {
-	"sdktools/python/swig_dmeutils_lib/swig_dmeutils_lib_python2.5.vpc" [$WIN32]
+	"sdktools/python/swig_dmeutils_lib/swig_dmeutils_lib_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "swig_dmeutils_lib_python2.6"
@@ -1399,7 +1399,7 @@ $Project "swig_dmeutils_lib_python2.6"
 
 $Project "swig_swig_dmxedit_lib_python2.5"
 {
-	"sdktools/python/swig_swig_dmxedit_lib/swig_swig_dmxedit_lib_python2.5.vpc" [$WIN32]
+	"sdktools/python/swig_swig_dmxedit_lib/swig_swig_dmxedit_lib_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "swig_swig_dmxedit_lib_python2.6"
@@ -1409,7 +1409,7 @@ $Project "swig_swig_dmxedit_lib_python2.6"
 
 $Project "swig_dmxedit_lib_python2.5"
 {
-	"sdktools/python/swig_dmxedit_lib/swig_dmxedit_lib_python2.5.vpc" [$WIN32]
+	"sdktools/python/swig_dmxedit_lib/swig_dmxedit_lib_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "swig_dmxedit_lib_python2.6"
@@ -1419,7 +1419,7 @@ $Project "swig_dmxedit_lib_python2.6"
 
 $Project "swig_materialobjects_lib_python2.5"
 {
-	"sdktools/python/swig_materialobjects_lib/swig_materialobjects_lib_python2.5.vpc" [$WIN32]
+	"sdktools/python/swig_materialobjects_lib/swig_materialobjects_lib_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "swig_materialobjects_lib_python2.6"
@@ -1429,7 +1429,7 @@ $Project "swig_materialobjects_lib_python2.6"
 
 $Project "swig_mdlobjects_lib_python2.5"
 {
-	"sdktools/python/swig_mdlobjects_lib/swig_mdlobjects_lib_python2.5.vpc" [$WIN32]
+	"sdktools/python/swig_mdlobjects_lib/swig_mdlobjects_lib_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "swig_mdlobjects_lib_python2.6"
@@ -1439,7 +1439,7 @@ $Project "swig_mdlobjects_lib_python2.6"
 
 $Project "swig_movieobjects_lib_python2.5"
 {
-	"sdktools/python/swig_movieobjects_lib/swig_movieobjects_lib_python2.5.vpc" [$WIN32]
+	"sdktools/python/swig_movieobjects_lib/swig_movieobjects_lib_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "swig_movieobjects_lib_python2.6"
@@ -1554,7 +1554,7 @@ $Project "tier3test"
 
 $Project "toolutils"
 {
-	"tools/toolutils/toolutils.vpc" [$WIN32]
+	"tools/toolutils/toolutils.vpc" [$WIN32||$WIN64]
 }
 
 $Project "traceperf"
@@ -1654,7 +1654,7 @@ $Project "valvemaya_maya2012"
 
 $Project "valve_pyd_python2.5"
 {
-	"sdktools/python/valve_pyd/valve_pyd_python2.5.vpc" [$WIN32]
+	"sdktools/python/valve_pyd/valve_pyd_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "valve_pyd_python2.6"
@@ -1664,7 +1664,7 @@ $Project "valve_pyd_python2.6"
 
 $Project "valvepython_python2.5"
 {
-	"sdktools/python/valvePython/valvePython_python2.5.vpc" [$WIN32]
+	"sdktools/python/valvePython/valvePython_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "valvepython_python2.6"
@@ -1874,12 +1874,12 @@ $Project "voice_tweak"
 
 $Project "vp_python2.5"
 {
-	"sdktools/python/vp/vp_python2.5.vpc" [$WIN32]
+	"sdktools/python/vp/vp_python2.5.vpc" [$WIN32||$WIN64]
 }
 
 $Project "vp_python2.6"
 {
-	"sdktools/python/vp/vp_python2.6.vpc" [$WIN32]
+	"sdktools/python/vp/vp_python2.6.vpc" [$WIN32||$WIN64]
 }
 
 $Project "vp4"
@@ -2337,12 +2337,12 @@ $Project "ZipAlign"
 
 $Project "socketlib"
 {
-	"socketlib/socketlib.vpc"   [$WIN32||$X360]
+	"socketlib/socketlib.vpc"   [$WIN32||$X360||$WIN64]
 }
 
 $Project "videocache"
 {
-	"utils/videocache/videocache.vpc" [$WIN32]
+	"utils/videocache/videocache.vpc" [$WIN32||$WIN64]
 }
 
 $Project "localize"

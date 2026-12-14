@@ -24,6 +24,8 @@ $Macro			SWIG_P_FILE	"$SWIGFILE.py"
 
 $Macro			SWIG_C_FILE	"$SWIGFILE_wrap_python$PYTHONVER.cpp"
 
+$Conditional	AUTOSWIG	0
+
 $Configuration
 {
 	$Compiler

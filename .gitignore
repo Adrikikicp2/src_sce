@@ -142,6 +142,10 @@ lib/public/*
 !lib/public/win64/
 lib/public/win64/*
 !lib/public/win64/steam_api64.lib
+!lib/common/cairo/*
+!lib/common/pango/*
+!lib/common/glib/*
+!lib/common/python/2.5/*
 
 !lib/common/
 lib/common/*
