@@ -80,6 +80,7 @@ Win32/
 *.log
 *.cod
 *.i
+!sdktools/python/**/*.i
 *.manifest
 *.embed.manifest
 *.intermediate.manifest
