@@ -89,6 +89,10 @@ vc[0-9][0-9][0-9].pdb
 vc[0-9][0-9].idb
 vc[0-9][0-9][0-9].idb
 
+*_wrap_python2.5.cpp
+swig_python2.5/
+swig_python2.5_win64/
+
 #=============================================================================
 # Generated code (Protobuf, Qt MOC/UIC/RCC, Shader compiler)
 #=============================================================================
@@ -150,10 +154,10 @@ lib/common/*
 lib/common/nvapi/*
 !lib/common/nvapi/nvapi.lib
 
-!lib/common/cairo/*
-!lib/common/pango/*
-!lib/common/glib/*
-!lib/common/python/*
+!lib/common/cairo/
+!lib/common/pango/
+!lib/common/glib/
+!lib/common/python/
 
 !lib/win32/
 lib/win32/*
