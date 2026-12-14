@@ -38,10 +38,10 @@ $Project $PROJNAME
 		$File	"../particles/particles_internal.h"
 	}
 
-	$Folder "Link Libraries" [$WIN32]
+	$Folder "Link Libraries" [$WIN32||$WIN64]
 	{
-		$Lib "$SRCDIR\lib\common\blobulator"
-		$Lib "$SRCDIR\lib\public\bitmap"
+		$Lib "$SRCDIR\lib\common$PLATSUBDIR\blobulator"
+		$Lib "$SRCDIR\lib\public$PLATSUBDIR\bitmap"
 	}
 	
 	$Folder "Link Libraries" [$X360]

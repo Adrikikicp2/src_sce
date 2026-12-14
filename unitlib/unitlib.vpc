@@ -40,6 +40,6 @@ $Project "Unitlib"
 
 	$Folder	"Header Files"
 	{
-		$File	"$SRCDIR\public\unitlib\unitlib.h"
+		$File	"$SRCDIR\Public\unitlib\UnitLib.h"
 	}
 }

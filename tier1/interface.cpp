@@ -254,7 +254,7 @@ static HMODULE Sys_LoadLibraryGuts( const char *pLibraryName )
 		{
 			StackToolsNotify_LoadedLibrary( str );
 		}
-#if 0	// you can enable this block to help track down why a module isn't loading:
+#if 1	// you can enable this block to help track down why a module isn't loading:
 		else
 		{
 #ifdef  _WINDOWS
@@ -479,7 +479,8 @@ CSysModule *Sys_LoadModule( const char *pModuleName )
 	{
 		// full path failed, let LoadLibrary() try to search the PATH now
 		hDLL = Sys_LoadLibrary( pModuleName );
-#if defined( _DEBUG )
+		//DEVELOPR: Disable this temporally until we fix why toolload failed.
+//#if defined( _DEBUG )
 		if ( !hDLL )
 		{
 // So you can see what the error is in the debugger...
@@ -508,7 +509,7 @@ CSysModule *Sys_LoadModule( const char *pModuleName )
 			Msg( "Failed to load %s: %s\n", pModuleName, dlerror() );
 #endif // _WIN32
 		}
-#endif // DEBUG
+//#endif // DEBUG
 	}
 
 	// If running in the debugger, assume debug binaries are okay, otherwise they must run with -allowdebug
