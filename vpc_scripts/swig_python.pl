@@ -24,8 +24,8 @@ my $srcDir = $ARGV[ 0 ];
 my $pyVer = $ARGV[ 1 ];
 my $swigFile = $ARGV[ 2 ];
 my $outBinDir = $ARGV[ 3 ];
-my $swigOutDir = "swig_python${pyVer}";
-my $swigC = "${swigFile}_wrap_python${pyVer}.cpp";
+my $swigOutDir = $ARGV[ 4 ] || "swig_python${pyVer}";
+my $swigC      = "${swigFile}_wrap_python${pyVer}.cpp";
 
 my $swig = $srcDir . "\\devtools\\swigwin-1.3.40\\swig.exe";
 $swig =~ s:/:\\:g;
@@ -72,7 +72,7 @@ if ( -f "${swigOutDir}/${swigC}" )
 # Warning 383 is: Warning(383): operator++ ignored
 # Warning 503 is: Warning(503): Can't wrap 'operator |' unless renamed to a valid identifier.
 # We disable these to avoid spamming the console.
-my $swigCmd = "${swig} -Fmicrosoft -ignoremissing -w383 -w503 -c++ -Iswig_python${pyVer} -I${srcDir}/public -outdir ${swigOutDir} -o ${swigOutDir}/${swigC} -python ${swigFile}.i";
+my $swigCmd = "${swig} -Fmicrosoft -ignoremissing -w383 -w503 -c++ -I${swigOutDir} -I${srcDir}/public -outdir ${swigOutDir} -o ${swigOutDir}/${swigC} -python ${swigFile}.i";
 $swigCmd =~ s:/:\\:g;
 if ( !$opt_q )
 {
