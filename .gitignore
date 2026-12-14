@@ -93,6 +93,8 @@ vc[0-9][0-9][0-9].idb
 swig_python2.5/
 swig_python2.5_win64/
 
+common/quicktime_win32/
+
 #=============================================================================
 # Generated code (Protobuf, Qt MOC/UIC/RCC, Shader compiler)
 #=============================================================================
