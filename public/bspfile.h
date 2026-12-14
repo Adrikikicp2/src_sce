@@ -309,7 +309,7 @@ enum
 	LUMP_AREAPORTALS				= 21,	// *
 	LUMP_FACEBRUSHES				= 22,	// * Index of the brush each face came from
 	LUMP_FACEBRUSHLIST				= 23,	// *
-	LUMP_UNUSED1					= 24,	// *
+	LUMP_FAKEENTITIES					= 24,	// *
 	LUMP_UNUSED2					= 25,	// *
 
 	LUMP_DISPINFO					= 26,
