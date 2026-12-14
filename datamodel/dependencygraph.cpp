@@ -7,6 +7,7 @@
 #include "dependencygraph.h"
 #include "datamodel/idatamodel.h"
 #include "datamodel/dmelement.h"
+#include "datamodel/dmattributevar.h"
 #include "mathlib/mathlib.h" // for swap
 
 #include "datamodel/dmattribute.h"

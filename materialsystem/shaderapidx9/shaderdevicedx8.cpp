@@ -703,7 +703,7 @@ bool CShaderDeviceMgrDx8::ComputeCapsFromD3D( HardwareCaps_t *pCaps, int nAdapte
 	// Slam 3.0 shaders off for Intel
 	if ( pCaps->m_VendorID == VENDORID_INTEL )
 	{
-		pCaps->m_SupportsShaderModel_3_0 = false;
+		pCaps->m_SupportsShaderModel_3_0 = true; //DEVELOPR: Today Intel is more advanced -_-
 	}
 
 	pCaps->m_MaxVertexShader30InstructionSlots = 0;
@@ -1045,13 +1045,15 @@ bool CShaderDeviceMgrDx8::ComputeCapsFromD3D( HardwareCaps_t *pCaps, int nAdapte
 		else if ( pCaps->m_VendorID == VENDORID_INTEL )
 		{
 			// Intel does not have performant vertex textures
-			pCaps->m_bDX10Card = false;
+			pCaps->m_bDX10Card = true;
 
 			// Intel supports DX10 SRGB on Broadwater and better
 			// The two checks are for devices from GMA generation (0x29A2-0x2A43) and HD graphics (0x0042-0x2500)
+			/*
 			pCaps->m_bDX10Blending = ( ( pCaps->m_DeviceID >= 0x29A2 ) && ( pCaps->m_DeviceID <= 0x2A43  ) ) ||
 									 ( ( pCaps->m_DeviceID >= 0x0042 ) && ( pCaps->m_DeviceID <= 0x2500  ) );
-
+									 */
+			pCaps->m_bDX10Blending = true;
 			if( pCaps->m_bDX10Blending )
 			{
 				pCaps->m_bFogColorSpecifiedInLinearSpace = true;

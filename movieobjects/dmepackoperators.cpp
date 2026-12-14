@@ -300,14 +300,19 @@ bool CDmePackVMatrixOperator::IsDirty()
 	return false;
 }
 
+//DEVELOPR: I had to replace this function because 
+//VS2013 implemented static analysis, and this would 
+//throw a warning (C4789) that is treated as an error
+//in VS2026. 
 void CDmePackVMatrixOperator::Operate()
 {
 	VMatrix v;
-	for ( uint i = 0; i < 16; ++i )
+	float* pFlat = v.Base();         
+	for (uint i = 0; i < 16; ++i)
 	{
-		*( v[ i ] ) = m_cells[ i ].Get();
+		pFlat[i] = m_cells[i].Get();
 	}
-	m_vmatrix.Set( v );
+	m_vmatrix.Set(v);
 }
 
 void CDmePackVMatrixOperator::GetInputAttributes( CUtlVector< CDmAttribute * > &attrs )
