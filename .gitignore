@@ -153,7 +153,7 @@ lib/common/nvapi/*
 !lib/common/cairo/*
 !lib/common/pango/*
 !lib/common/glib/*
-!lib/common/python/2.5/*
+!lib/common/python/*
 
 !lib/win32/
 lib/win32/*
