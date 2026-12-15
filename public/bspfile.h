@@ -309,7 +309,9 @@ enum
 	LUMP_AREAPORTALS				= 21,	// *
 	LUMP_FACEBRUSHES				= 22,	// * Index of the brush each face came from
 	LUMP_FACEBRUSHLIST				= 23,	// *
-	LUMP_FAKEENTITIES					= 24,	// *
+	//LUMP_FAKEENTITIES					= 24,	// * DEVELOPR: Compatibility with TI?
+	//LUMP_PROPHULLVERTS					= 24,	// * DEVELOPR: Compatibility with ASW?
+	LUMP_UNUSED1					= 24,
 	LUMP_UNUSED2					= 25,	// *
 
 	LUMP_DISPINFO					= 26,
@@ -726,6 +728,28 @@ public:
 #define DISP_INFO_FLAG_HAS_MULTIBLEND	0x40000000
 #define DISP_INFO_FLAG_MAGIC			0x80000000
 
+
+//DEVELOPR: Brought those thingies from strata, IDK how to implement them here.
+struct DispSubNeighbor_t
+{
+	unsigned int     neighbor;
+	unsigned char    neighborOrient;
+	unsigned char    span;
+	unsigned char    neighborSpan;
+};
+
+struct DispNeighbor_t
+{
+	DispSubNeighbor_t neighbors[2];
+};
+
+struct DispCornerNeighbors_t
+{
+	unsigned int neighbors[4];
+	unsigned char neighborCount;
+};
+
+//DEVELOPR: The struct as it was originally. Dont attempt to backport anything yet
 class ddispinfo_t
 {
 public:
@@ -756,6 +780,7 @@ public:
 	enum unnamed { ALLOWEDVERTS_SIZE = PAD_NUMBER( MAX_DISPVERTS, 32 ) / 32 };
 	unsigned long	m_AllowedVerts[ALLOWEDVERTS_SIZE];	// This is built based on the layout and sizes of our neighbors
 														// and tells us which vertices are allowed to be active.
+														
 };
 
 
@@ -781,8 +806,8 @@ struct dprimitive_t
 	unsigned char type;
 	unsigned int	firstIndex;
 	unsigned int	indexCount;
-	unsigned short	firstVert;
-	unsigned short	vertCount;
+	unsigned int	firstVert;
+	unsigned int	vertCount;
 };
 
 struct dprimvert_t
@@ -979,12 +1004,24 @@ struct dleafambientindex_t
 	unsigned short firstAmbientSample;
 };
 
+/** DEVELOPR: For comparison, this is Strata's version. They bumped short to int.
+struct dbrushside_t
+{
+	unsigned int    planenum;
+	int             texinfo;
+	int             dispinfo;
+	byte            bevel;
+	byte            thin;
+};
+*/
 struct dbrushside_t
 {
 	DECLARE_BYTESWAP_DATADESC();
 	unsigned short	planenum;		// facing out of the leaf
-	short			texinfo;
-	short			dispinfo;		// displacement info (BSPVERSION 7)
+	//short			texinfo;
+	//short			dispinfo;		// displacement info (BSPVERSION 7)
+	int				texinfo;
+	int				dispinfo;
 	byte			bevel;			// is the side a bevel plane? (BSPVERSION 7)
 	byte			thin;			// is a thin side?
 };
