@@ -779,8 +779,8 @@ struct dprimitive_t
 {
 	DECLARE_BYTESWAP_DATADESC();
 	unsigned char type;
-	unsigned short	firstIndex;
-	unsigned short	indexCount;
+	unsigned int	firstIndex;
+	unsigned int	indexCount;
 	unsigned short	firstVert;
 	unsigned short	vertCount;
 };

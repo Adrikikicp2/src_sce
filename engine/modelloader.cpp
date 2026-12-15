@@ -1824,6 +1824,11 @@ void Mod_LoadPrimitives( void )
 	CMapLoadHelper lh( LUMP_PRIMITIVES );
 
 	in = (dprimitive_t *)lh.LumpBase();
+
+	int lumpSize = lh.LumpSize();
+	Msg("PRIM lump: size=%d sizeof(dprimitive_t)=%d mod=%d\n",
+		lumpSize, (int)sizeof(dprimitive_t), lumpSize % (int)sizeof(dprimitive_t));
+
 	if (lh.LumpSize() % sizeof(*in))
 		Host_Error ("Mod_LoadPrimitives: funny lump size in %s", lh.GetMapPathName());
 	count = lh.LumpSize() / sizeof(*in);
